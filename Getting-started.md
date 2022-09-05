@@ -1,7 +1,4 @@
-In order to use pydactyl in your projects you will need to import it into your code.
-
-# Getting started
-For this to work you will need a Pterodactyl panel, application API key with read rights.
+In order to use pydactyl in your projects you will need to import it into your code. For this to work you will need a Pterodactyl panel, application API key with read rights.
 
 The following example shows you how to connect and communicate with the API object.
 ```python
