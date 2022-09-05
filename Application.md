@@ -7,7 +7,7 @@ The following example shows you how to connect and communicate with the API obje
 ```python
 from pydactyl import Application
 
-app = Application(url=https://yourdomain.com, api_key=yourKey)
+app = Application(url="https://yourdomain.com", api_key="yourKey")
 print(app.get_servers())
 ```
 First we import the Application class from the pydactyl.py file. After we imported the class we want to pass it our information like our site `url` and our application `api_key`. Now that we have our object with the name `app` we can call the functions within the object. In this example we ask the application to return all the servers on the Pterodactyl panel with `app.get_servers()`. This returns a JSON/dict object which we can use to extract the information we need.
