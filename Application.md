@@ -38,7 +38,7 @@ Example:
 ```python
 # Updating user email and password
 response = app.update_user(
-               user_id=4
+               user_id=4,
                email="example2@mail.com",
                password="StrongPassword2"
            )
